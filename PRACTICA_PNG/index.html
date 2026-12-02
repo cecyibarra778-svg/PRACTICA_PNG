@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="VETA: mobiliario para sentarte, imaginar y crear.">
+  <title>VETA | Siéntate, imagina y crea</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="inicio">
+  <header class="site-header">
+    <a class="site-logo" href="#" aria-label="VETA, inicio">
+      <span class="site-logo__eyebrow">Botón</span>
+      <span class="site-logo__name">VETA</span>
+    </a>
+
+    <nav class="site-navigation" aria-label="Navegación principal">
+      <ul class="site-navigation__actions">
+        <li>
+          <button class="icon-button" type="button" aria-label="Abrir carrito de compra">
+            <img src="assets/images/icono-carrito.svg" alt="">
+          </button>
+        </li>
+        <li>
+          <button class="icon-button" type="button" aria-label="Seleccionar idioma">
+            <img src="assets/images/icono-idioma.svg" alt="">
+          </button>
+        </li>
+        <li>
+          <button class="icon-button" type="button" aria-label="Abrir menú">
+            <img src="assets/images/icono-menu.svg" alt="">
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__decorations" aria-hidden="true">
+        <img src="assets/images/decoracion-boton-rosa.svg" alt="">
+        <img src="assets/images/decoracion-boton-verde.svg" alt="">
+        <img src="assets/images/ilustracion-creatividad.svg" alt="">
+      </div>
+      <div class="hero__content">
+        <p class="hero__intro">Siéntate, imagina y</p>
+        <h1 class="hero__title" id="hero-title">¡Crea!</h1>
+        <a class="button button--primary" href="#colecciones">Conoce más</a>
+      </div>
+    </section>
+
+    <section class="collections" id="colecciones" aria-label="Explora VETA">
+      <article class="collection-card" id="veta">
+        <img
+          class="collection-card__image"
+          src="assets/images/veta-espacio-creativo.png"
+          alt="Espacio creativo infantil con mobiliario VETA"
+        >
+        <div class="collection-card__content">
+          <h2 class="collection-card__title">VETA</h2>
+          <a class="button button--card" href="#producto">Conoce más</a>
+        </div>
+      </article>
+
+      <article class="collection-card" id="puntos-de-venta">
+        <img
+          class="collection-card__image"
+          src="assets/images/puntos-de-venta.jpeg"
+          alt="Mobiliario y materiales en un punto de venta"
+        >
+        <div class="collection-card__content">
+          <h2 class="collection-card__title">Puntos de venta</h2>
+          <a class="button button--card" href="#puntos-de-venta">Conoce más</a>
+        </div>
+      </article>
+
+      <article class="collection-card" id="materiales">
+        <img
+          class="collection-card__image"
+          src="assets/images/materiales-madera.png"
+          alt="Detalle de la textura de la madera"
+        >
+        <div class="collection-card__content">
+          <h2 class="collection-card__title">Materiales</h2>
+          <a class="button button--card" href="#materiales">Conoce más</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="product-detail" id="producto" aria-labelledby="product-title">
+      <div class="product-gallery" role="group" aria-label="Galería del producto">
+        <button class="gallery-control gallery-control--previous" type="button" aria-label="Ver imagen anterior">
+          <span aria-hidden="true">‹</span>
+        </button>
+        <img
+          class="product-gallery__main-image"
+          src="assets/images/taburete-veta-rosa.png"
+          alt="Taburete VETA con asiento rosa y estructura de madera"
+        >
+        <button class="gallery-control gallery-control--next" type="button" aria-label="Ver imagen siguiente">
+          <span aria-hidden="true">›</span>
+        </button>
+        <ul class="product-gallery__thumbnails" aria-label="Imágenes del producto">
+          <li>
+            <button
+              type="button"
+              aria-label="Ver taburete completo en rosa"
+              aria-pressed="true"
+              data-image-alt="Taburete VETA completo con asiento rosa"
+            >
+              <img src="assets/images/taburete-veta-rosa.png" alt="">
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Ver taburete con asiento verde"
+              aria-pressed="false"
+              data-image-alt="Detalle del taburete VETA con asiento verde"
+            >
+              <img src="assets/images/taburete-veta-verde.jpeg" alt="">
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              aria-label="Ver detalle del asiento rosa"
+              aria-pressed="false"
+              data-image-alt="Detalle del asiento rosa del taburete VETA"
+            >
+              <img src="assets/images/taburete-veta-detalle-rosa.jpeg" alt="">
+            </button>
+          </li>
+        </ul>
+      </div>
+
+      <article class="product-information">
+        <h2 class="visually-hidden" id="product-title">Taburete VETA</h2>
+        <dl class="product-specifications">
+          <div class="product-specifications__row">
+            <dt>Dimensiones</dt>
+            <dd>Ø 350 mm · H 440 mm</dd>
+          </div>
+          <div class="product-specifications__row">
+            <dt>Materiales</dt>
+            <dd>MDF de 18 mm (asiento); madera de pino natural (estructura); taquetes de madera (ensambles)</dd>
+          </div>
+          <div class="product-specifications__row">
+            <dt>Estructura</dt>
+            <dd>Patas de 40 × 20 × 440 mm, soportes de 40 × 20 × 350 mm</dd>
+          </div>
+          <div class="product-specifications__row">
+            <dt>Acabado</dt>
+            <dd>Estructura barnizada, asiento pintado y barnizado</dd>
+          </div>
+          <div class="product-specifications__row">
+            <dt>Ensamble</dt>
+            <dd>Incluye taquetes y herrajes para montaje</dd>
+          </div>
+        </dl>
+
+        <fieldset class="product-colors">
+          <legend class="visually-hidden">Selecciona un color</legend>
+          <label class="product-color">
+            <input type="radio" name="color-producto" value="azalea-rosado">
+            <span class="product-color__swatch product-color__swatch--pink" aria-hidden="true"></span>
+            <span class="product-color__name">Azalea Rosado</span>
+            <span class="product-color__code">43RR 19/444</span>
+          </label>
+          <label class="product-color">
+            <input type="radio" name="color-producto" value="hoja-de-palmera">
+            <span class="product-color__swatch product-color__swatch--green" aria-hidden="true"></span>
+            <span class="product-color__name">Hoja de palmera</span>
+            <span class="product-color__code">10GY 52/541</span>
+          </label>
+        </fieldset>
+
+        <p class="product-note">Hecho con madera de pino y otros materiales controlados.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="site-logo site-logo--footer" href="#" aria-label="VETA, volver al inicio">
+      <span class="site-logo__eyebrow">Botón</span>
+      <span class="site-logo__name">VETA</span>
+    </a>
+    <nav class="footer-navigation" aria-label="Navegación del pie de página">
+      <ul>
+        <li><a href="#colecciones">VETA</a></li>
+        <li><a href="#puntos-de-venta">Puntos de venta</a></li>
+        <li><a href="#materiales">Materiales</a></li>
+      </ul>
+    </nav>
+  </footer>
+</body>
+</html>
